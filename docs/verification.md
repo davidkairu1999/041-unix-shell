@@ -32,7 +32,9 @@ project creates processes and has no threads. There are no third-party runtime
 dependencies to audit; no C dependency vulnerability audit is claimed.
 
 The checked-in GitHub Actions workflow repeats normal/debug, tests, ASan, UBSan,
-coverage and demo from clean checkouts on Ubuntu 24.04 and macOS 15. Successful
+coverage and demo from clean checkouts on Ubuntu 24.04. Local macOS verification
+also repeats these checks from a clean Git archive. Hosted macOS jobs were queued
+without starting, so they are not claimed as passing evidence. Successful
 remote results and the exact published commit are verified separately at release
 and recorded in the consolidated Project 100 batch report. A workflow file alone
 is not evidence of a passing remote run.
