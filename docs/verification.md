@@ -1,6 +1,6 @@
 # Verification evidence
 
-Executed on 2026-12-02 using Apple Clang 21.0.0, Darwin arm64 and Python 3.12.2.
+Executed on 2026-12-02 using Apple Clang 21.0.0, Darwin arm64 and Python 3.10.11 in the confirmed local clean-archive run.
 Machine-readable measurements are in [verification.json](verification.json);
 the compiler's source report is in [coverage.txt](coverage.txt).
 
