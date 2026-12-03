@@ -2,6 +2,7 @@
 import json
 import os
 from pathlib import Path
+import re
 import shutil
 import subprocess
 
@@ -11,10 +12,19 @@ def run(args, **kwargs):
 
 
 def tool(name):
+    # Ubuntu installs version-suffixed LLVM tools; select the compiler's major.
+    compiler = subprocess.check_output(['clang', '--version'], text=True)
+    match = re.search(r'clang version (\d+)', compiler)
+    if match:
+        versioned = shutil.which(name + '-' + match.group(1))
+        if versioned:
+            return versioned
     found = shutil.which(name)
     if found:
         return found
-    return subprocess.check_output(['xcrun', '--find', name], text=True).strip()
+    if shutil.which('xcrun'):
+        return subprocess.check_output(['xcrun', '--find', name], text=True).strip()
+    raise RuntimeError('Install the LLVM tools matching clang: ' + name)
 
 
 directory = Path('build/coverage')
