@@ -1,0 +1,57 @@
+{
+  "project": "041",
+  "date": "2026-12-02",
+  "compiler": "Apple clang version 21.0.0 (clang-2100.3.34.2)",
+  "platform": "Darwin arm64",
+  "parser_assertions": 83,
+  "executor_assertions": 51,
+  "integration_tests": 37,
+  "checks": {
+    "normal": "PASS",
+    "debug": "PASS",
+    "asan": "PASS",
+    "ubsan": "PASS",
+    "coverage": "PASS",
+    "demo": "PASS"
+  },
+  "coverage": {
+    "branches": {
+      "count": 369,
+      "covered": 274,
+      "notcovered": 95,
+      "percent": 74.25474254742548
+    },
+    "functions": {
+      "count": 16,
+      "covered": 16,
+      "percent": 100
+    },
+    "instantiations": {
+      "count": 18,
+      "covered": 18,
+      "percent": 100
+    },
+    "lines": {
+      "count": 389,
+      "covered": 325,
+      "percent": 83.54755784061697
+    },
+    "mcdc": {
+      "count": 0,
+      "covered": 0,
+      "notcovered": 0,
+      "percent": 0
+    },
+    "regions": {
+      "count": 659,
+      "covered": 536,
+      "notcovered": 123,
+      "percent": 81.33535660091047
+    }
+  },
+  "learning": {
+    "documentationReviewed": false,
+    "personalWalkthrough": false,
+    "independentChange": false
+  }
+}

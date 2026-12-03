@@ -1,0 +1,11 @@
+$ p100sh --script <owned-scratch>/demo.script
+# Pipeline, exclusive output, input redirection, no-clobber preservation, help
+hello systems
+hello systems
+p100sh: cd DIRECTORY | pwd | exit [0..255] | help
+Foreground commands, quotes, escaping, pipelines, < input, > new-output.
+No expansion, append, background jobs, or command substitution.
+stderr:
+output redirection: File exists
+exit status: 0
+preserved output: hello systems
